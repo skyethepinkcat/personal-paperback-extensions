@@ -4,7 +4,7 @@ const KEY_KOMGA_PASSWORD = 'serverPassword'
 const KEY_SHOW_ON_DECK = 'showOnDeck'
 const KEY_SHOW_CONTINUE_READING = 'showContinueReading'
 
-const DEFAULT_KOMGA_BASE_URL = 'https://demo.komga.org'
+const DEFAULT_KOMGA_BASE_URL = 'https://komga.skyenet.online'
 const DEFAULT_KOMGA_USERNAME = 'demo@komga.org'
 const DEFAULT_KOMGA_PASSWORD = 'komga-demo'
 const DEFAULT_SHOW_ON_DECK = true
