@@ -6091,5 +6091,5 @@ export type UpdatePasswordByUserIdResponses = {
 export type UpdatePasswordByUserIdResponse = UpdatePasswordByUserIdResponses[keyof UpdatePasswordByUserIdResponses];
 
 export type ClientOptions = {
-    baseUrl: 'https://demo.komga.org' | 'http://localhost:{port}' | (string & {});
+    baseUrl: 'https://komga.skyenet.online' | 'http://localhost:{port}' | (string & {});
 };
