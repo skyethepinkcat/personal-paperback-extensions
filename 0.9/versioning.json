@@ -1,12 +1,12 @@
 {
-  "buildTime": "2026-03-18T14:36:07.401Z",
+  "buildTime": "2026-03-18T14:39:07.331Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.57",
     "types": "1.0.0-alpha.57"
   },
   "repository": {
-    "name": "Default Extensions",
-    "description": "Default extensions for Paperback 0.8"
+    "name": "Skyenet Extensions",
+    "description": "Skye's extensions for Paperback 0.9"
   },
   "sources": [
     {
